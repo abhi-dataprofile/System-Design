@@ -474,7 +474,7 @@ Cross-domain products must use verified patient/encounter identity and minimum n
 ## References
 
 - [Data Mesh Principles and Logical Architecture](https://martinfowler.com/articles/data-mesh-principles.html)
-- [Data Mesh — Principles and Best Practices](https://martinfowler.com/articles/data-mesh-principles.html)
+- [Data Mesh: Delivering Data-Driven Value at Scale](https://www.oreilly.com/library/view/data-mesh/9781492092384/)
 - [OpenLineage specification](https://openlineage.io/docs/spec/)
 - [OpenMetadata documentation](https://docs.open-metadata.org/)
 - [DataHub documentation](https://docs.datahub.com/)
