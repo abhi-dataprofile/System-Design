@@ -91,6 +91,7 @@ The running example is a multi-tenant operations assistant: it reads authorized 
 - [65 — Operational analytics, reverse ETL, and closed-loop decision systems](lessons/65-operational-analytics-reverse-etl-and-closed-loop-decision-systems.md)
 - [66 — Data products, platform governance, and federated ownership](lessons/66-data-products-platform-governance-and-federated-ownership.md)
 - [67 — Platform engineering, internal developer portals, and golden paths](lessons/67-platform-engineering-internal-developer-portals-and-golden-paths.md)
-- Next: integration testing, service virtualization, and test-data management.
+- [68 — Integration testing, service virtualization, and test-data management](lessons/68-integration-testing-service-virtualization-and-test-data-management.md)
+- Next: legacy modernization, strangler migrations, and safe system replacement.
 
 Each lesson includes a mental model, choices, failure modes, a worked example, interview practice, and references where useful. Daily updates should add a substantial lesson or refine an earlier one, update this index, and explain changes. Avoid invented performance claims.
