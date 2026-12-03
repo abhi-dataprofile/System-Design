@@ -93,6 +93,7 @@ The running example is a multi-tenant operations assistant: it reads authorized 
 - [67 — Platform engineering, internal developer portals, and golden paths](lessons/67-platform-engineering-internal-developer-portals-and-golden-paths.md)
 - [68 — Integration testing, service virtualization, and test-data management](lessons/68-integration-testing-service-virtualization-and-test-data-management.md)
 - [69 — Legacy modernization, strangler migrations, and safe system replacement](lessons/69-legacy-modernization-strangler-migrations-and-safe-system-replacement.md)
-- Next: build-versus-buy decisions, vendor evaluation, and SaaS integration governance.
+- [70 — Build versus buy, vendor evaluation, and SaaS integration governance](lessons/70-build-versus-buy-vendor-evaluation-and-saas-integration-governance.md)
+- Next: enterprise architecture governance, technology standards, and exception management.
 
 Each lesson includes a mental model, choices, failure modes, a worked example, interview practice, and references where useful. Daily updates should add a substantial lesson or refine an earlier one, update this index, and explain changes. Avoid invented performance claims.
