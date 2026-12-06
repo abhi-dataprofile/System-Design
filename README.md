@@ -96,6 +96,7 @@ The running example is a multi-tenant operations assistant: it reads authorized 
 - [70 — Build versus buy, vendor evaluation, and SaaS integration governance](lessons/70-build-versus-buy-vendor-evaluation-and-saas-integration-governance.md)
 - [71 — Enterprise architecture governance, technology standards, and exception management](lessons/71-enterprise-architecture-governance-technology-standards-and-exception-management.md)
 - [72 — Application portfolio rationalization, dependency mapping, and technical debt governance](lessons/72-application-portfolio-rationalization-dependency-mapping-and-technical-debt-governance.md)
-- Next: production readiness reviews, service ownership, and operational handoff.
+- [73 — Production readiness reviews, service ownership, and operational handoff](lessons/73-production-readiness-reviews-service-ownership-and-operational-handoff.md)
+- Next: team topology, Conway's Law, cognitive load, and socio-technical boundaries.
 
 Each lesson includes a mental model, choices, failure modes, a worked example, interview practice, and references where useful. Daily updates should add a substantial lesson or refine an earlier one, update this index, and explain changes. Avoid invented performance claims.
