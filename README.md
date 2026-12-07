@@ -97,6 +97,7 @@ The running example is a multi-tenant operations assistant: it reads authorized 
 - [71 — Enterprise architecture governance, technology standards, and exception management](lessons/71-enterprise-architecture-governance-technology-standards-and-exception-management.md)
 - [72 — Application portfolio rationalization, dependency mapping, and technical debt governance](lessons/72-application-portfolio-rationalization-dependency-mapping-and-technical-debt-governance.md)
 - [73 — Production readiness reviews, service ownership, and operational handoff](lessons/73-production-readiness-reviews-service-ownership-and-operational-handoff.md)
-- Next: team topology, Conway's Law, cognitive load, and socio-technical boundaries.
+- [74 — Team topology, Conway's Law, cognitive load, and socio-technical boundaries](lessons/74-team-topology-conways-law-cognitive-load-and-socio-technical-boundaries.md)
+- Next: quality-attribute scenarios, architecture tradeoff analysis, and design review facilitation.
 
 Each lesson includes a mental model, choices, failure modes, a worked example, interview practice, and references where useful. Daily updates should add a substantial lesson or refine an earlier one, update this index, and explain changes. Avoid invented performance claims.
