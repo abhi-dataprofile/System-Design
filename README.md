@@ -101,6 +101,7 @@ The running example is a multi-tenant operations assistant: it reads authorized 
 - [75 — Quality-attribute scenarios, architecture tradeoff analysis, and design review facilitation](lessons/75-quality-attribute-scenarios-architecture-tradeoff-analysis-and-design-review-facilitation.md)
 - [76 — Architecture fitness functions, continuous conformance, and evolutionary architecture](lessons/76-architecture-fitness-functions-continuous-conformance-and-evolutionary-architecture.md)
 - [77 — Architecture decision economics, reversibility, real options, and staged commitments](lessons/77-architecture-decision-economics-reversibility-real-options-and-staged-commitments.md)
-- Next: architecture roadmaps, transition states, dependency-aware sequencing, and benefits realization.
+- [78 — Architecture roadmaps, transition states, dependency-aware sequencing, and benefits realization](lessons/78-architecture-roadmaps-transition-states-dependency-aware-sequencing-and-benefits-realization.md)
+- Next: technical strategy communication, architecture diagrams, design documents, and executive decision narratives.
 
 Each lesson includes a mental model, choices, failure modes, a worked example, interview practice, and references where useful. Daily updates should add a substantial lesson or refine an earlier one, update this index, and explain changes. Avoid invented performance claims.
